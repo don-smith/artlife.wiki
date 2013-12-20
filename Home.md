@@ -1,1 +1,1 @@
-Welcome to the artlife wiki!
+Hola! Welcome to the artlife wiki!
