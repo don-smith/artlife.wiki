@@ -1,7 +1,15 @@
+### Context
+
 * Evolutionary algorithms are a branch of [Metaheuristics][4]. It's probably worth researching this entire type of algorithms.
 * According to the various types of [machine learning algorithms][5], it looks like [Reinforcement Learning][6] and [Developmental Robotics][7] are probably the most relevant ones for ArtLife. 
 * [Learning to learn (multi-task learning)][8] might be promising too. When persuing, consider the MATLAB package [MALSAR][9].
 * Definitely spend some time researching [Bayesian Network][10] learning.
+
+### Reading list
+
+* http://en.wikipedia.org/wiki/Gene_expression_programming
+* http://en.wikipedia.org/wiki/Genetic_algorithm
+
 
 
 [4]: http://en.wikipedia.org/wiki/Metaheuristic
