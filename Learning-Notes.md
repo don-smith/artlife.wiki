@@ -12,5 +12,3 @@
 [9]: http://www.public.asu.edu/~jye02/Software/MALSAR/
 [10]: http://en.wikipedia.org/wiki/Bayesian_network
 
-
-[Home](home)
