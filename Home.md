@@ -4,4 +4,4 @@ A personal project positioned at the crossroads of computational biology, artifi
 
 ### Contents
 
-[Learning Notes](Learning-Notes)
+[Learning Notes](wiki/Learning-Notes)
