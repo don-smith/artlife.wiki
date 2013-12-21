@@ -4,10 +4,10 @@ A personal project positioned at the crossroads of computational biology, artifi
 
 ### Contents
 
-[Motivations](wiki/Motivations)
-[Implementation](wiki/Implementation)
-[Learning Notes](wiki/Learning-Notes)
-[Random Notes](wiki/Random-Notes)
+* [Motivations](wiki/Motivations)
+* [Implementation](wiki/Implementation)
+* [Learning Notes](wiki/Learning-Notes)
+* [Random Notes](wiki/Random-Notes)
 
 ### Tools used
 
