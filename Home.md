@@ -5,6 +5,7 @@ A personal project positioned at the crossroads of computational biology, artifi
 ### Contents
 
 * [Motivations](wiki/Motivations)
+* [Milestone Eras](wiki/Milestone-Eras)
 * [Implementation](wiki/Implementation)
 * [Learning Notes](wiki/Learning-Notes)
 * [Random Notes](wiki/Random-Notes)

@@ -9,6 +9,13 @@
 
 * http://en.wikipedia.org/wiki/Gene_expression_programming
 * http://en.wikipedia.org/wiki/Genetic_algorithm
+* http://en.wikipedia.org/wiki/Agent-based_model
+* http://en.wikipedia.org/wiki/Chaos_theory
+* http://en.wikipedia.org/wiki/Dynamical_systems
+* http://en.wikipedia.org/wiki/Strange_attractor#Strange_attractor
+* http://www.scholarpedia.org/article/Attractor
+* http://en.wikipedia.org/wiki/L-systems
+* http://en.wikipedia.org/wiki/Climate_model
 
 
 

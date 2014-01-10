@@ -1,0 +1,5 @@
+Milestone Eras are basically a designation of effort in artlife. These are named after the [eras](1) of Earth's [geologic timescale](2). To be clear, the effort does not make any attempt to simulate life during that time, but rather is just using the name as inspiration and an excuse to research. Hopefully you'll get the idea.
+
+## Paleoarchaen 
+
+Inspired by an era when life began on Earth, this effort aims to start small as it's also modelling the beginning of life. The target lifeform is **Cyanophyta**, also called [Cyanobacteria](3). This is a [prokaryotic](4) [photoautotroph](5) that uses [photosynthesis](6) for energy production and [binary fission](7) for reproduction. These qualities made it a compelling choice to start with since these characteristics are realistic, realitively less complex, easier to build upon in future eras, and have potential for some nice visualizations. They also have a significant impact on their ecology so we can keep them around. [More](wiki/Paleoarchaen)
