@@ -10,8 +10,8 @@ Inspired by an era when life began on Earth, this effort aims to start small as 
 
 ### Computational Outcomes
 
-* Cell division using SVG - need to explore options
-* Reproduction of the cells with proximal order ([example][9])
+* Cell division along an animated path using SVG - need to explore options
+* Reproduction of the cells with proximal order - into filaments ([example][9])
 * How to represent CO2 and sunlight levels: same throughout ecosystem? varying spacial concentrations? pixel level? with perlin noise?
 
 ### Biological Outcomes
